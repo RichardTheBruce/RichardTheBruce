@@ -27,7 +27,7 @@
 <rect class="bar" style="animation-delay:0.18s" x="250.3" y="189.9" width="14.7" height="2.1" rx="2" fill="#C97D3E" opacity="1"><title>2025-01: 34 commits</title></rect>
 <text x="250.3" y="212" class="m" font-size="10">2025</text>
 <rect class="bar" style="animation-delay:0.20s" x="274.1" y="190.0" width="14.7" height="2.0" rx="2" fill="#C97D3E" opacity="1"><title>2025-02: 7 commits</title></rect>
-<rect class="bar" style="animation-delay:0.22s" x="297.8" y="183.6" width="14.7" height="8.4" rx="2" fill="#C97D3E" opacity="1"><title>2025-03: 136 commits</title></rect>
+<rect class="bar" style="animation-delay:0.22s" x="297.8" y="183.7" width="14.7" height="8.3" rx="2" fill="#C97D3E" opacity="1"><title>2025-03: 136 commits</title></rect>
 <rect class="bar" style="animation-delay:0.24s" x="321.6" y="189.2" width="14.7" height="2.8" rx="2" fill="#C97D3E" opacity="1"><title>2025-04: 46 commits</title></rect>
 <rect class="bar" style="animation-delay:0.26s" x="345.4" y="186.0" width="14.7" height="6.0" rx="2" fill="#C97D3E" opacity="1"><title>2025-05: 97 commits</title></rect>
 <rect class="bar" style="animation-delay:0.28s" x="369.1" y="190.0" width="14.7" height="2.0" rx="2" fill="#C97D3E" opacity="1"><title>2025-06: 5 commits</title></rect>
@@ -41,14 +41,14 @@
 <text x="535.4" y="212" class="m" font-size="10">2026</text>
 <rect class="bar" style="animation-delay:0.44s" x="559.2" y="190.0" width="14.7" height="2.0" rx="2" fill="#2A2723" opacity=".9"><title>2026-02: 0 commits</title></rect>
 <rect class="bar" style="animation-delay:0.46s" x="582.9" y="189.7" width="14.7" height="2.3" rx="2" fill="#C97D3E" opacity="1"><title>2026-03: 37 commits</title></rect>
-<rect class="bar" style="animation-delay:0.48s" x="606.7" y="165.8" width="14.7" height="26.2" rx="2" fill="#C97D3E" opacity="1"><title>2026-04: 426 commits</title></rect>
-<rect class="bar" style="animation-delay:0.50s" x="630.5" y="153.1" width="14.7" height="38.9" rx="2" fill="#C97D3E" opacity="1"><title>2026-05: 633 commits</title></rect>
+<rect class="bar" style="animation-delay:0.48s" x="606.7" y="165.9" width="14.7" height="26.1" rx="2" fill="#C97D3E" opacity="1"><title>2026-04: 426 commits</title></rect>
+<rect class="bar" style="animation-delay:0.50s" x="630.5" y="153.2" width="14.7" height="38.8" rx="2" fill="#C97D3E" opacity="1"><title>2026-05: 633 commits</title></rect>
 <rect class="bar" style="animation-delay:0.52s" x="654.2" y="181.8" width="14.7" height="10.2" rx="2" fill="#C97D3E" opacity="1"><title>2026-06: 166 commits</title></rect>
 <rect class="bar" style="animation-delay:0.54s" x="678.0" y="168.3" width="14.7" height="23.7" rx="2" fill="#C97D3E" opacity="1"><title>2026-07: 386 commits</title></rect>
 <rect class="bar" style="animation-delay:0.56s" x="701.7" y="182.3" width="14.7" height="9.7" rx="2" fill="#C97D3E" opacity="1"><title>2026-08: 158 commits</title></rect>
-<rect class="bar" style="animation-delay:0.58s" x="725.5" y="160.0" width="14.7" height="32.0" rx="2" fill="#C97D3E" opacity="1"><title>2026-09: 520 commits</title></rect>
-<rect class="bar" style="animation-delay:0.60s" x="749.2" y="96.1" width="14.7" height="95.9" rx="2" fill="#C97D3E" opacity="1"><title>2026-10: 1559 commits</title></rect>
-<rect class="bar" style="animation-delay:0.62s" x="773.0" y="56.0" width="14.7" height="136.0" rx="2" fill="url(#g)" opacity="1"><title>2026-11: 2212 commits</title></rect>
-<text x="780.4" y="48.0" text-anchor="middle" class="t" font-size="12" font-weight="650">2,212</text>
-<rect class="bar" style="animation-delay:0.64s" x="796.8" y="164.0" width="14.7" height="28.0" rx="2" fill="#C97D3E" opacity="1"><title>2026-12: 456 commits</title></rect>
+<rect class="bar" style="animation-delay:0.58s" x="725.5" y="160.1" width="14.7" height="31.9" rx="2" fill="#C97D3E" opacity="1"><title>2026-09: 520 commits</title></rect>
+<rect class="bar" style="animation-delay:0.60s" x="749.2" y="96.3" width="14.7" height="95.7" rx="2" fill="#C97D3E" opacity="1"><title>2026-10: 1559 commits</title></rect>
+<rect class="bar" style="animation-delay:0.62s" x="773.0" y="56.0" width="14.7" height="136.0" rx="2" fill="url(#g)" opacity="1"><title>2026-11: 2216 commits</title></rect>
+<text x="780.4" y="48.0" text-anchor="middle" class="t" font-size="12" font-weight="650">2,216</text>
+<rect class="bar" style="animation-delay:0.64s" x="796.8" y="164.0" width="14.7" height="28.0" rx="2" fill="#C97D3E" opacity="1"><title>2026-12: 457 commits</title></rect>
 </svg>
