@@ -51,6 +51,6 @@
 <rect class="bar" style="animation-delay:0.62s" x="751.2" y="56.0" width="14.3" height="136.0" rx="2" fill="url(#g)" opacity="1"><title>2026-11: 2216 commits</title></rect>
 <text x="758.4" y="48.0" text-anchor="middle" class="t" font-size="12" font-weight="650">2,216</text>
 <rect class="bar" style="animation-delay:0.64s" x="774.3" y="156.4" width="14.3" height="35.6" rx="2" fill="#C97D3E" opacity="1"><title>2026-12: 580 commits</title></rect>
-<rect class="bar" style="animation-delay:0.66s" x="797.3" y="190.0" width="14.3" height="2.0" rx="2" fill="#C97D3E" opacity="1"><title>2027-01: 1 commits</title></rect>
+<rect class="bar" style="animation-delay:0.66s" x="797.3" y="190.0" width="14.3" height="2.0" rx="2" fill="#C97D3E" opacity="1"><title>2027-01: 3 commits</title></rect>
 <text x="797.3" y="212" class="m" font-size="10">2027</text>
 </svg>
